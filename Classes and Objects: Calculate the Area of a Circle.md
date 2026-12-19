@@ -35,5 +35,3 @@ Sample run:
 
 ## Result
 Successfully wrote a Python program that uses a class `cse` and its method `mech` to calculate the **area of a circle**. For a radius of 5, the area is 78.54.
-
-**Note:** Some labs expect `pi = 3.14`, which would give 78.5 for the same input. If your sample output uses that value, replace `math.pi` with `3.14` and remove the rounding if needed.
