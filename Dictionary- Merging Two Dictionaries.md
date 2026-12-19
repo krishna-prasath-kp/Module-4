@@ -30,5 +30,3 @@ print(result)
 
 ## Result
 Successfully wrote a Python program that merges two dictionaries using the `**` unpacking operator. The key `'c'` exists in both dictionaries, so its value from `dict2` (40) overwrites the value from `dict1` (30).
-
-**Note:** The question doesn't give the dictionaries, so I chose sample ones. If your lab provides specific dictionaries, replace `dict1` and `dict2` with them and the output will change accordingly.
