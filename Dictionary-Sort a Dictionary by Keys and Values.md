@@ -57,4 +57,3 @@ Sorted by values: {'cherry': 'dark red', 'mango': 'orange', 'apple': 'red', 'ban
 
 Successfully wrote a Python program that sorts a dictionary alphabetically by its **keys** and by its **values** using `sorted()` with `dict()`.
 
-**Note:** The question doesn't give the dictionary, so I chose a sample one. If your lab provides a specific dictionary, replace `data` with it and the output will change accordingly.
