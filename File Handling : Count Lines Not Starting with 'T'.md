@@ -40,5 +40,3 @@ Output:
 
 ## Result
 Successfully wrote a Python program that reads the file `story.txt` and counts the lines that do not start with `'T'`. In the sample file, only the lines beginning with `a` and `it` do not start with `'T'`, so the count is 2.
-
-**Note:** The file `story.txt` must be in the same folder as the program, otherwise Python raises a `FileNotFoundError`. A blank line also counts as "not starting with T", since `startswith("T")` is `False` for it.
